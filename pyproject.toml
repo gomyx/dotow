@@ -1,0 +1,4 @@
+[project]
+name = "dotow"
+version = "0.1.0"
+description = "dotow - dot segments for URLs, in Python"
